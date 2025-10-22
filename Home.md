@@ -1,1 +1,1 @@
-Welcome to the e-commerce-platform wiki!
+# E-commerce platform plans
